@@ -19,6 +19,7 @@
       <p>
         <a href="docs/FAQ.md"><img src="https://img.shields.io/badge/%F0%9F%93%96-MANUAL-007ec6?style=flat-square" alt="Manual" /></a>
         <a href="#installation"><img src="https://img.shields.io/badge/%F0%9F%94%A7-INSTALLATION-007ec6?style=flat-square" alt="Installation" /></a>
+        <a href="#other-projects"><img src="https://img.shields.io/badge/%F0%9F%94%97-OTHER%20PROJECTS-007ec6?style=flat-square" alt="Other projects" /></a>
         <a href="README.it.md"><img src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B9-LEGGILO%20IN%20ITALIANO-007ec6?style=flat-square" alt="Leggilo in italiano" /></a>
       </p>
     </td>
@@ -367,6 +368,12 @@ awkward, that is a feature request. Issues are open — three templates (bug,
 question, feature) carry the context, and the good questions become FAQ
 entries. A note on expectations: this is a hobby project — everything gets
 read, but no response times are promised.
+
+## Other projects
+
+- [Manto.RustPad](https://github.com/heavymanto/Manto.RustPad) — a log viewer for files that don't fit in RAM, written in Rust
+- [MantoFlashPdf](https://github.com/heavymanto/Manto.FlashPdf) — Word to PDF in ~20 ms per document, 115× faster than LibreOffice, written in Rust from scratch
+- [MantoX](https://mantox.it/bio) — the blog, and the person behind all of this
 
 ## License
 
