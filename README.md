@@ -371,8 +371,8 @@ read, but no response times are promised.
 
 ## Other projects
 
-- [Manto.RustPad](https://github.com/heavymanto/Manto.RustPad) — a log viewer for files that don't fit in RAM, written in Rust
-- [MantoFlashPdf](https://github.com/heavymanto/Manto.FlashPdf) — Word to PDF in ~20 ms per document, 115× faster than LibreOffice, written in Rust from scratch
+- [Manto.RustPad](https://mantox.it/showcase/rustpad) — a log viewer for files that don't fit in RAM, written in Rust · [code](https://github.com/heavymanto/Manto.RustPad)
+- [MantoFlashPdf](https://mantox.it/showcase/flashpdf) — Word to PDF in ~20 ms per document, 115× faster than LibreOffice, written in Rust from scratch · [code](https://github.com/heavymanto/Manto.FlashPdf)
 - [MantoX](https://mantox.it) — the blog, and the person behind all of this
 
 ## License
